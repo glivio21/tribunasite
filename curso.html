@@ -142,37 +142,107 @@ a.tb-card:hover{border-color:var(--red);transform:translateY(-3px)}
 .tb-note{font-size:13.5px;color:var(--mut);text-align:center;margin:26px auto 0;max-width:760px}
 @media (max-width:1000px){.tb-sv{grid-template-columns:repeat(2,minmax(0,1fr))}.tb-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.tb-mods{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:700px){.tb-sv,.tb-sv--2,.tb-two,.tb-vids,.tb-mods{grid-template-columns:minmax(0,1fr)}.tb-steps{grid-template-columns:minmax(0,1fr)}.tb-phero{padding:36px 0 44px}}
+/* curso v2 */
+.tb-chero{padding:56px 0 64px;background:radial-gradient(900px 520px at 78% 40%,rgba(227,24,30,.30),transparent 62%),linear-gradient(180deg,#0a0a0c,#0d0808 70%,#0a0a0c)}
+.tb-chero__grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:center}
+.tb-chero .tb-h1{font-size:clamp(36px,5vw,62px)}
+.tb-chero p.tb-sub{font-size:19px;color:#dcdce2;max-width:600px;margin:0 0 26px}
+.tb-checks{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:10px}
+.tb-checks li{position:relative;padding-left:32px;font-size:16.5px;color:var(--txt)}
+.tb-checks li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--red)}
+.tb-checks li::after{content:"";position:absolute;left:7px;top:7px;width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.tb-buy{background:linear-gradient(180deg,#19191d,#101013);border:1px solid var(--line);border-radius:20px;padding:30px 28px;position:relative;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.tb-buy::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--red),var(--gold))}
+.tb-buy h2{font-family:"Fugaz One",sans-serif;font-weight:400;font-size:24px;text-transform:uppercase;margin:0 0 4px}
+.tb-buy__sub{color:var(--mut);font-size:14.5px;margin:0 0 20px}
+.tb-buy__x{font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.tb-buy__big{font-family:"Fugaz One",sans-serif;font-size:58px;line-height:1;color:var(--gold);margin:2px 0 6px}
+.tb-buy__big small{font-size:26px}
+.tb-buy__alt{font-size:15.5px;color:var(--txt);margin:0 0 22px}
+.tb-buy .tb-btn{width:100%;margin-bottom:10px}
+.tb-buy__note{font-size:12.5px;color:var(--mut);margin:8px 0 0;text-align:center}
+.tb-buy .tb-checks{margin:18px 0 0;padding-top:18px;border-top:1px solid var(--line)}
+.tb-buy .tb-checks li{font-size:14.5px;color:var(--mut)}
+.tb-cstats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.tb-who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.tb-who .tb-card{padding:28px 24px}
+.tb-who .tb-card h3{font-size:21px;margin-bottom:10px}
+.tb-num{font-family:"Fugaz One",sans-serif;font-size:15px;color:var(--red2);letter-spacing:.1em;display:block;margin-bottom:8px}
+.tb-inst{display:grid;grid-template-columns:260px minmax(0,1fr);gap:44px;align-items:center}
+.tb-inst img{width:100%;height:auto;display:block;filter:drop-shadow(0 16px 44px rgba(227,24,30,.4))}
+.tb-inst p{color:var(--mut);font-size:17px;margin:0 0 14px}
+.tb-inst p strong{color:var(--txt)}
+.tb-faq{max-width:860px;margin:0 auto;display:grid;gap:12px}
+.tb-faq details{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.tb-faq summary{cursor:pointer;list-style:none;padding:20px 54px 20px 22px;font-weight:700;font-size:17px;position:relative}
+.tb-faq summary::-webkit-details-marker{display:none}
+.tb-faq summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-family:"Fugaz One",sans-serif;font-size:26px;color:var(--gold)}
+.tb-faq details[open] summary::after{content:"\2212"}
+.tb-faq details p{margin:0;padding:0 22px 20px;color:var(--mut);font-size:16px}
+.tb-faq details a{color:var(--gold);text-decoration:underline}
+.tb-last{text-align:center;background:linear-gradient(135deg,#8f0d12,#e3181e);border-radius:22px;padding:52px 28px}
+.tb-last h2{font-family:"Fugaz One",sans-serif;font-weight:400;font-size:clamp(28px,4vw,44px);text-transform:uppercase;margin:0 0 12px;line-height:1.1}
+.tb-last p{font-size:18px;margin:0 auto 26px;max-width:640px;color:#fff}
+.tb-last .tb-cta{justify-content:center}
+.tb-last .tb-btn--ghost{border-color:rgba(255,255,255,.6)}
+@media (max-width:900px){.tb-chero__grid,.tb-inst{grid-template-columns:minmax(0,1fr);gap:32px}.tb-chero{padding:30px 0 48px}.tb-cstats{grid-template-columns:repeat(2,1fr)}.tb-who{grid-template-columns:minmax(0,1fr)}.tb-inst img{max-width:200px;margin:0 auto}.tb-inst{text-align:center}}
 </style>
-<section class="tb-phero"><div class="tb-wrap">
- <span class="tb-kicker">Curso de Tribal Wars</span>
- <h1 class="tb-h1">Chega de ser noob. Jogue como uma <span>lenda</span></h1>
- <p>O curso mais completo de Tribal Wars: mais de 180 aulas organizadas em ordem cronológica, do primeiro acesso às estratégias avançadas.</p>
- <div class="tb-cta"><a class="tb-btn tb-btn--red" href="https://pay.hotmart.com/U96903865S" target="_blank" rel="noopener">Quero me inscrever</a><a class="tb-btn tb-btn--ghost" href="https://wa.me/5521979460795?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20o%20Curso%20de%20Tribal%20Wars." target="_blank" rel="noopener">Tirar dúvidas no WhatsApp</a></div>
- <div class="tb-chips"><span class="tb-chip"><b>+180</b> aulas</span><span class="tb-chip">Para <b>iniciantes</b> e <b>veteranos</b></span><span class="tb-chip">Estude no <b>seu ritmo</b></span><span class="tb-chip">Compra segura pela <b>Hotmart</b></span></div>
-</div></section>
-
-<section class="tb-sec" style="padding-top:56px"><div class="tb-wrap tb-two">
- <img src="assets_ext/assets.zyrosite.com/YbNn6zG5q2SbD0MQ/curso-tw-dOqZ6RxnjzhOMK1r.png" alt="Curso de Tribal Wars" loading="lazy">
+<section class="tb-chero"><div class="tb-wrap tb-chero__grid">
  <div>
-  <span class="tb-kicker">Sobre o curso</span>
-  <h2 class="tb-h2">Tudo o que você precisa para <b>se destacar</b></h2>
-  <p>O curso foi planejado em ordem cronológica: começa pelos conceitos básicos, para quem está chegando agora, e evolui até estratégias avançadas que mesmo jogadores experientes podem aplicar. Ninguém fica perdido e cada um acompanha no seu ritmo.</p>
-  <p>As aulas são do Lívio, do Tribuna Tribal Wars, e cobrem todas as áreas do jogo, da evolução da conta à liderança de tribo.</p>
-  <p class="tb-quote">Seja o jogador que todas as tribos querem ter no time.</p>
+  <span class="tb-kicker">Curso de Tribal Wars</span>
+  <h1 class="tb-h1">Do básico ao <span>PRO</span>: o curso completo de Tribal Wars</h1>
+  <p class="tb-sub">Mais de 180 aulas em ordem cronológica para você evoluir a conta, entender a guerra e virar o jogador que toda tribo quer ter.</p>
+  <ul class="tb-checks">
+   <li>Do primeiro acesso às estratégias avançadas</li>
+   <li>Serve para quem está começando e para veteranos</li>
+   <li>Aulas com o Lívio, do Tribuna Tribal Wars</li>
+  </ul>
+  <div class="tb-cta"><a class="tb-btn tb-btn--ghost" href="#conteudo">Ver o conteúdo</a><a class="tb-btn tb-btn--ghost" href="https://wa.me/5521979460795?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20o%20Curso%20de%20Tribal%20Wars." target="_blank" rel="noopener">Tirar dúvidas</a></div>
+ </div>
+ <aside class="tb-buy">
+  <h2>Acesso ao curso</h2>
+  <p class="tb-buy__sub">Todas as aulas, do básico ao avançado.</p>
+  <div class="tb-buy__x">12x de</div>
+  <div class="tb-buy__big"><small>R$</small> 43,44<small>*</small></div>
+  <p class="tb-buy__alt">ou <strong>R$ 420,00</strong> à vista</p>
+  <a class="tb-btn tb-btn--red" href="https://pay.hotmart.com/U96903865S" target="_blank" rel="noopener">Quero me inscrever</a>
+  <p class="tb-buy__note">* Parcelamento no cartão, com juros. Compra processada pela Hotmart.</p>
+  <ul class="tb-checks">
+   <li>Mais de 180 aulas</li>
+   <li>50% de desconto nos Scripts Automatizados</li>
+   <li>Tutoriais exclusivos de uso dos scripts</li>
+  </ul>
+ </aside>
+</div></section>
+
+<section class="tb-sec" style="padding:0 0 28px"><div class="tb-wrap">
+ <div class="tb-cstats">
+  <div class="tb-stat"><strong>+180</strong><span>aulas</span></div>
+  <div class="tb-stat"><strong>6</strong><span>áreas do jogo</span></div>
+  <div class="tb-stat"><strong>100%</strong><span>online</span></div>
+  <div class="tb-stat"><strong>No seu</strong><span>ritmo</span></div>
  </div>
 </div></section>
 
-<section class="tb-sec tb-band"><div class="tb-wrap">
- <div class="tb-head"><span class="tb-kicker">Conteúdo</span><h2 class="tb-h2">O que você vai <b>aprender</b></h2></div>
- <div class="tb-mods">
-  <div class="tb-card"><h3>Introdução ao Tribal Wars</h3><p>Aulas básicas e introdutórias para quem está começando do zero.</p></div>
-  <div class="tb-card"><h3>Módulo básico e intermediário</h3><p>Evolução da conta, recursos, tropas e os fundamentos de ataque e defesa.</p></div>
-  <div class="tb-card"><h3>Táticas e estratégias avançadas</h3><p>As jogadas que surpreendem o oponente e decidem guerras.</p></div>
-  <div class="tb-card"><h3>Liderança de tribos</h3><p>Como organizar, liderar e manter uma tribo competitiva.</p></div>
-  <div class="tb-card"><h3>Scripts e ferramentas</h3><p>Uso de scripts manuais e automatizados para jogar com eficiência.</p></div>
-  <div class="tb-card"><h3>Gameplay na prática</h3><p>Aulas práticas mostrando tudo sendo aplicado em jogo.</p></div>
+<section class="tb-sec"><div class="tb-wrap">
+ <div class="tb-head"><span class="tb-kicker">Para quem é</span><h2 class="tb-h2">Um curso para <b>cada fase</b> do jogador</h2></div>
+ <div class="tb-who">
+  <div class="tb-card"><h3>Está começando agora</h3><p>Aprenda o jogo na ordem certa, sem pular etapas e sem depender de tentativa e erro para evoluir a conta.</p></div>
+  <div class="tb-card"><h3>Já joga, mas travou</h3><p>Entenda onde está perdendo tempo, organize a conta e passe a jogar com método, tropas e objetivos claros.</p></div>
+  <div class="tb-card"><h3>Quer liderar ou competir</h3><p>Estratégias avançadas, leitura de guerra, uso de scripts e liderança de tribo para disputar o topo do mundo.</p></div>
  </div>
- <p class="tb-note">Bônus para alunos: 50% de desconto nos Scripts Automatizados e tutoriais exclusivos de uso dos scripts.</p>
+</div></section>
+
+<section class="tb-sec tb-band" id="conteudo"><div class="tb-wrap">
+ <div class="tb-head"><span class="tb-kicker">Conteúdo</span><h2 class="tb-h2">O que você vai <b>aprender</b></h2><p class="tb-lead">O conteúdo é cronológico: cada bloco prepara você para o seguinte.</p></div>
+ <div class="tb-mods">
+  <div class="tb-card"><span class="tb-num">MÓDULO 01</span><h3>Introdução ao Tribal Wars</h3><p>Aulas básicas e introdutórias para quem está começando do zero.</p></div>
+  <div class="tb-card"><span class="tb-num">MÓDULO 02</span><h3>Básico e intermediário</h3><p>Evolução da conta, recursos, tropas e os fundamentos de ataque e defesa.</p></div>
+  <div class="tb-card"><span class="tb-num">MÓDULO 03</span><h3>Táticas e estratégias avançadas</h3><p>As jogadas que surpreendem o oponente e decidem guerras.</p></div>
+  <div class="tb-card"><span class="tb-num">MÓDULO 04</span><h3>Liderança de tribos</h3><p>Como organizar, liderar e manter uma tribo competitiva.</p></div>
+  <div class="tb-card"><span class="tb-num">MÓDULO 05</span><h3>Scripts e ferramentas</h3><p>Uso de scripts manuais e automatizados para jogar com eficiência.</p></div>
+  <div class="tb-card"><span class="tb-num">MÓDULO 06</span><h3>Gameplay na prática</h3><p>Aulas práticas mostrando tudo sendo aplicado em jogo.</p></div>
+ </div>
 </div></section>
 
 <section class="tb-sec"><div class="tb-wrap">
@@ -180,9 +250,44 @@ a.tb-card:hover{border-color:var(--red);transform:translateY(-3px)}
  <div class="tb-vids"><div class="tb-frame"><iframe src="https://www.youtube.com/embed/L_5MLezSNo4" title="Apresentação do Curso de Tribal Wars" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="tb-frame"><iframe src="https://www.youtube.com/embed/UmPfyMtOgmw" title="Curso de Tribal Wars" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div></div>
 </div></section>
 
-<section class="tb-sec" style="padding-top:0"><div class="tb-wrap tb-final">
- <div class="tb-box tb-box--red"><h3>Comece hoje</h3><p>Inscrição pela Hotmart, com formas de pagamento acessíveis. O momento de virar uma lenda é agora.</p><a class="tb-btn tb-btn--gold" href="https://pay.hotmart.com/U96903865S" target="_blank" rel="noopener">Ver valor e me inscrever</a></div>
- <div class="tb-box"><h3>Quer ir além?</h3><p>Combine o curso com os serviços do Tribuna: Conta PRO, Barra PRO, Raio X da Conta e mais.</p><a class="tb-btn tb-btn--ghost" href="services.html">Ver serviços</a></div>
+<section class="tb-sec tb-band"><div class="tb-wrap tb-inst">
+ <img src="assets_ext/assets.zyrosite.com/YbNn6zG5q2SbD0MQ/tribuna-logo-png-ALp2bKebpqT6zEEe.png" alt="Tribuna Tribal Wars" width="260" height="260" loading="lazy">
+ <div>
+  <span class="tb-kicker">Quem ensina</span>
+  <h2 class="tb-h2">Lívio, do <b>Tribuna Tribal Wars</b></h2>
+  <p>O curso é ministrado por <strong>Lívio (Livioprofight)</strong>, criador do Tribuna Tribal Wars, o canal que acompanha o jogo todos os dias, com mais de 1.500 vídeos publicados e mais de 240 lives com os líderes das maiores tribos.</p>
+  <p>É a mesma pessoa que analisa os mundos, comenta as guerras e produz os tutoriais mais assistidos do canal, agora organizando todo esse conhecimento em um passo a passo.</p>
+ </div>
+</div></section>
+
+<section class="tb-sec"><div class="tb-wrap">
+ <div class="tb-head"><span class="tb-kicker">Como funciona</span><h2 class="tb-h2">Quatro passos para <b>começar</b></h2></div>
+ <div class="tb-steps">
+  <div class="tb-step"><h3>Faça a inscrição</h3><p>Clique em "Quero me inscrever" e conclua a compra pela Hotmart.</p></div>
+  <div class="tb-step"><h3>Receba o acesso</h3><p>A Hotmart envia os dados de acesso para o e-mail usado na compra.</p></div>
+  <div class="tb-step"><h3>Assista no seu ritmo</h3><p>Siga as aulas na ordem ou vá direto ao assunto de que precisa.</p></div>
+  <div class="tb-step"><h3>Aplique no jogo</h3><p>Use o que aprendeu na sua conta e tire dúvidas pelo WhatsApp.</p></div>
+ </div>
+</div></section>
+
+<section class="tb-sec tb-band"><div class="tb-wrap">
+ <div class="tb-head"><span class="tb-kicker">Dúvidas</span><h2 class="tb-h2">Perguntas <b>frequentes</b></h2></div>
+ <div class="tb-faq">
+  <details><summary>Nunca joguei Tribal Wars. O curso serve para mim?</summary><p>Sim. O curso começa do zero, com aulas introdutórias, e avança aos poucos até as estratégias avançadas.</p></details>
+  <details><summary>Já sou jogador experiente. Vou aprender algo novo?</summary><p>O curso tem módulos de táticas avançadas, liderança de tribo, scripts e gameplay na prática, pensados para quem já joga e quer subir de nível.</p></details>
+  <details><summary>Quanto custa e como posso pagar?</summary><p>O curso custa R$ 420,00 à vista ou até 12x de R$ 43,44 no cartão, com juros. As formas de pagamento disponíveis aparecem na página da Hotmart.</p></details>
+  <details><summary>Como recebo o acesso?</summary><p>A compra é feita pela Hotmart, que envia os dados de acesso para o e-mail informado na inscrição.</p></details>
+  <details><summary>Aluno tem alguma vantagem nos outros serviços?</summary><p>Sim. Alunos do curso têm 50% de desconto nos Scripts Automatizados e acesso a tutoriais exclusivos de uso dos scripts. Veja em <a href="services.html">Serviços</a>.</p></details>
+  <details><summary>Ainda tenho dúvidas. Com quem falo?</summary><p>Chame no WhatsApp <a href="https://wa.me/5521979460795?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20o%20Curso%20de%20Tribal%20Wars." target="_blank" rel="noopener">+55 21 97946-0795</a> e fale direto com o Lívio.</p></details>
+ </div>
+</div></section>
+
+<section class="tb-sec"><div class="tb-wrap">
+ <div class="tb-last">
+  <h2>Chega de ser noob. Jogue como uma lenda</h2>
+  <p>Mais de 180 aulas esperando por você, por R$ 420,00 à vista ou 12x de R$ 43,44 no cartão.</p>
+  <div class="tb-cta"><a class="tb-btn tb-btn--gold" href="https://pay.hotmart.com/U96903865S" target="_blank" rel="noopener">Quero me inscrever</a><a class="tb-btn tb-btn--ghost" href="https://wa.me/5521979460795?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20o%20Curso%20de%20Tribal%20Wars." target="_blank" rel="noopener">Falar no WhatsApp</a></div>
+ </div>
 </div></section>
 </div><section id="6qulm486qaUFWFp9ND7u2" class="block" style="--cols:12;--rows:4;--width:1224px;--m-rows:1;--col-gap:24px;--row-gap:16px;--row-size:48px;--column-gap:24px;--block-padding-top:16px;--block-padding:16px 0 16px 0;--block-padding-right:0;--block-padding-bottom:16px;--block-padding-left:0;--m-block-padding:49px 16px 40px 16px;--oldContentWidth:1600px;" data-v-dae33481="" data-qa="block"><div class="block-background transition-with-bg" data-v-dae33481="" style="--v54623850:rgb(16, 15, 13);--v43bc18e8:50%;--v405267aa:0%;--v670e7a85:50%;--v69f964fb:center;--v5fd0528a:calc(-20svh * 50 / 100);--v2bb1834e:false;"><!----><!----><!----></div><div class="block-layout block-layout--layout" style="--m-grid-template-rows:11.94vw auto 2.78vw auto 21.11vw auto 0px;--t-grid-template-rows:minmax(43px, auto) minmax(20px, auto) minmax(10px, auto) minmax(31px, auto) minmax(76px, auto) minmax(51px, auto) 1fr;--small-desktop-grid-template-rows:minmax(3.27vw, auto) minmax(1.96vw, auto) minmax(1.31vw, auto) minmax(2.53vw, auto) minmax(4.00vw, auto) minmax(5.96vw, auto) 26.14vw;--grid-template-rows:minmax(40px, auto) minmax(24px, auto) minmax(16px, auto) minmax(31px, auto) minmax(49px, auto) minmax(73px, auto) 1fr;--m-grid-template-columns:33.54% 32.93% 33.54%;--grid-template-columns:38.24% 3.84% 0.65% 14.54% 0.65% 3.84% 38.24%;--m-block-min-height:auto;--t-block-min-height:219px;--small-desktop-block-min-height:auto;--block-min-height:553px;--v3f3138e2:1224px;--c27f45b8:360px;--v66d5c4a6:0 4.444444444444445vw;--v1984096a:0 16px;" data-v-dae33481=""><!--[--><!--[--><div class="layout-element layout-element--layout layout-element transition transition--" style="--text:center;--align:flex-start;--justify:flex-start;--m-element-margin:0 0 46px 0;--z-index:1;--grid-row:6/7;--grid-column:2/7;--m-grid-row:6/7;--m-grid-column:1/4;--v970c3d1a:73px;--v1df5386b:51px;" data-v-12e029d5="" data-qa="layout-element-wrapper:fzklugrp-i20wzffkjkaj"><!--[--><!----><!----><!----><!----><!----><div class="text-box layout-element__component layout-element__component--GridTextBox" id="FzKLUGrP-I20WZFfKjkAJ" data-v-12e029d5="" style="--v2b806092:break-spaces;--v12d9d480:initial;--d294b058:break-spaces;" data-qa="gridtextbox:fzklugrp-i20wzffkjkaj"><h6 style="color: rgb(255, 0, 0); --lineHeightDesktop: 1.3; --fontSizeDesktop: 32px">E-MAIL</h6><p class="body" style="color: rgb(255, 0, 0); --lineHeightDesktop: 1.3; --fontSizeDesktop: 18px"><strong>tribunatw@hotmail.com</strong></p></div><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!--[--><!--]--><!--]--></div><div class="layout-element layout-element--layout layout-element transition transition--" style="--icon-size:31px;--icon-color:rgb(255, 0, 0);--icon-spacing:space-between;--icon-direction:row;--icon-color-hover:rgb(58, 58, 58);--m-element-margin:0 0 48px 0;--space-between-icons:32px;--z-index:2;--grid-row:4/5;--grid-column:4/5;--m-grid-row:4/5;--m-grid-column:2/3;--v970c3d1a:31px;--v1df5386b:31px;" data-v-12e029d5="" data-qa="layout-element-wrapper:hx2bl82gfdpb5nutk_s8p"><!--[--><!----><!----><!----><!----><!----><!----><!----><div class="social-icons social-icons--row layout-element__component layout-element__component--GridSocialIcons" style="--m-icon-direction:row;--icon-padding-vertical:0;--icon-padding-horizontal:var(--space-between-icons);height:100%;--space-between-icons:0px;" id="Hx2bL82gfDPB5NUTk_s8p" data-v-12e029d5="" data-v-7a627136="" data-qa="gridsocialicons:hx2bl82gfdpb5nutk_s8p"><!--[--><a href="https://www.youtube.com/@tribunatribalwars" target="_blank" rel="noopener" title="Go to Youtube page" class="social-icons__link" data-v-7a627136=""><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" height="24" width="24">
 <path fill="currentColor" d="M23.4985 6.20286C23.2225 5.16356 22.4092 4.34503 21.3766 4.06726C19.505 3.5625 12 3.5625 12 3.5625C12 3.5625 4.49503 3.5625 2.62336 4.06726C1.59077 4.34508 0.777523 5.16356 0.501503 6.20286C0 8.08666 0 12.017 0 12.017C0 12.017 0 15.9474 0.501503 17.8312C0.777523 18.8705 1.59077 19.6549 2.62336 19.9327C4.49503 20.4375 12 20.4375 12 20.4375C12 20.4375 19.505 20.4375 21.3766 19.9327C22.4092 19.6549 23.2225 18.8705 23.4985 17.8312C24 15.9474 24 12.017 24 12.017C24 12.017 24 8.08666 23.4985 6.20286ZM9.54544 15.5855V8.44855L15.8181 12.0171L9.54544 15.5855Z"></path>
